@@ -14,3 +14,9 @@
    changes is ignored when computing turnover (simplification, noted in the notebook).
 5. Data gap: INDA starts 2012-02-03 and EPHE 2010-09-29, so India events before Feb 2012 (185) and Philippine events before
    Oct 2010 (54) have no tradable ETF and are excluded from return analysis.
+6. **Two interrupted runs (disclosure).** The final notebook execution was interrupted twice (session timeouts). Before the third,
+   detached run (2026-12-09 22:14–22:24, git commit cccb81c + README) the dev-window FinBERT results had already been printed once, by an interrupted run
+   of the same code. No grid, horizon, window, bar, or cost assumption was changed in between. The holdout cells were executed
+   only in the final run, whose outputs are the ones in `results/`. (The earlier random-score debug run also printed holdout LM numbers; see item 2.)
+7. FOMC-RoBERTa hawk/dove (item 1) and the optional supervised layer: the ridge layer was run (exploratory, walk-forward) — out-of-sample IC −0.02, no skill.
+8. Placebo draws: 1,000 as pre-registered (dev and holdout). The holdout placebo uses the single frozen parameter set.
