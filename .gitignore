@@ -5,3 +5,5 @@ em_speeches_2009_2026.parquet
 data/cache/speeches.parquet
 __pycache__/
 *.zip
+*.html
+.venv

@@ -1,0 +1,5 @@
+speeches: 3609 {'CHL': 239, 'IND': 834, 'KOR': 151, 'MEX': 324, 'MYS': 565, 'PHL': 689, 'THA': 337, 'TUR': 142, 'ZAF': 328}
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 2098.04it/s]
+finbert 0/3609  1s
+finbert 200/3609  168s
+finbert 400/3609  426s

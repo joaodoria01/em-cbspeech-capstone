@@ -1,0 +1,11 @@
+# analysis (cached-score path, ~2-3 min)
+pandas>=2.2
+numpy>=1.26
+pyarrow
+scipy
+statsmodels>=0.14
+scikit-learn
+matplotlib
+# only needed if RUN_SCORING = True (re-scoring speeches with FinBERT)
+torch
+transformers>=4.40
