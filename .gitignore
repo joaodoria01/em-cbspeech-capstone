@@ -1,0 +1,7 @@
+.venv/
+CBS_dataset_v1.0.csv
+bis/
+em_speeches_2009_2026.parquet
+data/cache/speeches.parquet
+__pycache__/
+*.zip
