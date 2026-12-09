@@ -1,0 +1,15 @@
+,0
+primary_FinBERT_AR5_t,0.2845463054822882
+primary_pass,False
+primary_bonferroni,False
+H2_FinBERT_t_given_LM,0.18916585668915872
+rule_WF_sharpe,-0.22840429176660723
+EEM_sharpe,0.15604824199125247
+EW_sharpe,0.10710553629907649
+placebo_percentile,2.1999999999999997
+holdout_FinBERT_AR5_coef_bp,1.1806856244566712
+holdout_FinBERT_AR5_t,0.059685806010641634
+holdout_rule_sharpe,0.5523979169985341
+holdout_EEM_sharpe,0.7602832452082667
+holdout_placebo_percentile,82.89999999999999
+H3_pass,False
