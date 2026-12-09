@@ -3,3 +3,20 @@ speeches: 3609 {'CHL': 239, 'IND': 834, 'KOR': 151, 'MEX': 324, 'MYS': 565, 'PHL
 finbert 0/3609  1s
 finbert 200/3609  168s
 finbert 400/3609  426s
+finbert 600/3609  615s
+finbert 800/3609  1467s
+finbert 1000/3609  1640s
+finbert 1200/3609  1843s
+finbert 1400/3609  2003s
+finbert 1600/3609  2593s
+finbert 1800/3609  2785s
+finbert 2000/3609  2958s
+finbert 2200/3609  3773s
+finbert 2400/3609  3919s
+finbert 2600/3609  4458s
+finbert 2800/3609  4570s
+finbert 3000/3609  4668s
+finbert 3200/3609  4796s
+finbert 3400/3609  5339s
+finbert 3600/3609  5499s
+finbert done
