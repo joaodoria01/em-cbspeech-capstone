@@ -1,0 +1,4 @@
+# extra packages only needed to re-score the speeches with FinBERT (RUN_SCORING = True)
+-r requirements.txt
+torch
+transformers>=4.40

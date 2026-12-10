@@ -1,3 +1,27 @@
+# %%
+# ---------- Colab setup (does nothing when you run this locally) ----------
+# In Google Colab the notebook opens on its own, without the data and code files next to it.
+# This cell checks whether we are in Colab; if so, it clones the GitHub repo (full history, so the pre-registration commit can be checked), moves into that folder
+# and installs the analysis packages from requirements.txt.
+import os, sys, subprocess
+try:
+    import google.colab          # only exists inside Google Colab
+    IN_COLAB = True
+except ImportError:
+    IN_COLAB = False
+
+GITHUB_REPO = "<USER>/<REPO>"    # e.g. "joaodoria/capstone-cbspeech" -- fill in once the repo is published
+
+if IN_COLAB:
+    if "<" in GITHUB_REPO:
+        raise RuntimeError("Set GITHUB_REPO = '<USER>/<REPO>' in this cell to the published GitHub repo first.")
+    repo_dir = "/content/" + GITHUB_REPO.split("/")[-1]
+    if not os.path.isdir(repo_dir):
+        subprocess.run(["git", "clone", f"https://github.com/{GITHUB_REPO}.git", repo_dir], check=True)
+    os.chdir(repo_dir)
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements.txt"], check=True)
+print("Running in Colab:", IN_COLAB, "| working folder:", os.getcwd())
+
 # %% [markdown]
 # # Do EM central-bank speeches move their country's stock market? — FinBERT vs Loughran-McDonald event study
 # **AI for Finance capstone — Joao Doria (IE University).**
