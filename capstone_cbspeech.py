@@ -10,11 +10,9 @@ try:
 except ImportError:
     IN_COLAB = False
 
-GITHUB_REPO = "<USER>/<REPO>"    # e.g. "joaodoria/capstone-cbspeech" -- fill in once the repo is published
+GITHUB_REPO = "joaodoria01/em-cbspeech-capstone"
 
 if IN_COLAB:
-    if "<" in GITHUB_REPO:
-        raise RuntimeError("Set GITHUB_REPO = '<USER>/<REPO>' in this cell to the published GitHub repo first.")
     repo_dir = "/content/" + GITHUB_REPO.split("/")[-1]
     if not os.path.isdir(repo_dir):
         subprocess.run(["git", "clone", f"https://github.com/{GITHUB_REPO}.git", repo_dir], check=True)

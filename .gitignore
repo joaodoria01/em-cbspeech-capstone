@@ -14,3 +14,8 @@ bis/
 # downloaded web pages / third-party documentation
 *.html
 codebook.pdf
+
+# generated manuscript outputs (rebuild with: python manuscript/build_docx.py)
+manuscript/*.docx
+manuscript/*.pdf
+manuscript/

@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<USER>/<REPO>/blob/main/capstone_cbspeech.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joaodoria01/em-cbspeech-capstone/blob/main/capstone_cbspeech.ipynb)
 
 # EM central-bank speech tone → country-ETF returns (AI for Finance capstone)
 
@@ -21,7 +21,7 @@ and can a small long-only investor trade it after costs? FinBERT is compared wit
 Everything needed (cached tone scores, prices, results) is in the repo. No downloads and no FinBERT run are needed.
 
 1. **Get the code.** Click the *Open in Colab* badge above, then run the first cell: in Colab it clones this repo, moves into it and
-   installs the packages. Locally: `git clone https://github.com/<USER>/<REPO>.git && cd <REPO>` and go to step 2.
+   installs the packages. Locally: `git clone https://github.com/joaodoria01/em-cbspeech-capstone.git && cd em-cbspeech-capstone` and go to step 2.
 2. **Install the packages** (local only; Colab does this in the first cell): `pip install -r requirements.txt`
    (analysis packages only: pandas, numpy, pyarrow, scipy, statsmodels, scikit-learn, matplotlib).
 3. **Run all cells** (*Runtime → Run all* in Colab), keeping `RUN_SCORING = False`. It uses the cached tone scores in `data/cache/` and takes
