@@ -19,7 +19,7 @@ FinBERT is no better than a 1990s-style word list (Loughran-McDonald), which is 
 | +20 days | −3.2 | −0.50 | 0.002 | −5.9 | −0.95 | −0.013 |
 
 - Primary test (needs t > 1.96): **FAIL** (t = 0.28). Bonferroni bar 2.64: nothing close. Top-vs-bottom tercile spreads are small and insignificant (FinBERT +5d: −1.9 bp, t −0.18).
-- **FinBERT vs LM head-to-head** (both in one regression, +5d): FinBERT t = 0.19, LM t = 0.15. The two measures are almost uncorrelated with each other (ρ ≈ 0), yet neither predicts returns. So "AI" adds nothing over the dictionary — because there is nothing to add.
+- **FinBERT vs LM head-to-head** (both in one regression, +5d): FinBERT t = 0.19, LM t = 0.15. The two measures are fairly correlated with each other (ρ ≈ 0.63), and neither predicts returns. So "AI" adds nothing over the dictionary — because there is nothing to add.
 - All-9 universe: same story (FinBERT +5d t = 0.73).
 - Supervised ridge on tone features, walk-forward: out-of-sample IC −0.02 (p = 0.38), positive in 4 of 11 years. No skill.
 - Holdout event study: FinBERT +5d coef +1.2 bp, t = 0.06; LM +1d t = −2.0 (one nominal rejection among 12 holdout tests, wrong sign for a "tone predicts" story, not significant after multiple testing).
