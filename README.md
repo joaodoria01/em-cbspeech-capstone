@@ -12,7 +12,7 @@ and can a small long-only investor trade it after costs? FinBERT is compared wit
 | `capstone_cbspeech.ipynb` / `.py` | The whole analysis (event study, trading rule, tuning, placebo, robustness, holdout). Heavily commented. |
 | `tone_scoring.py` | Builds the speech table, scores FinBERT / LM (and an unused hawk/dove scorer). |
 | `PREREGISTRATION.md`, `PREREG_DEVIATIONS.md` | Design fixed in advance; every deviation logged. |
-| `RESULTS_MEMO.md`, `DEFENSE_NOTES.md` | Plain-language findings; design choices + likely questions. |
+| `RESULTS_MEMO.md` | Plain-language findings. |
 | `results/*.csv`, `figures/*.png` | All outputs. |
 | `data/raw/` | Frozen prices (Yahoo adj. close), FRED DTB3 and VIX, LM dictionary. |
 | `data/cache/` | `speech_meta.parquet`, `scores_finbert.parquet`, `scores_lm.parquet` (cached tone scores; no full text). |

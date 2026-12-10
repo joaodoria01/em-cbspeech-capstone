@@ -20,3 +20,5 @@
    only in the final run, whose outputs are the ones in `results/`. (The earlier random-score debug run also printed holdout LM numbers; see item 2.)
 7. FOMC-RoBERTa hawk/dove (item 1) and the optional supervised layer: the ridge layer was run (exploratory, walk-forward) — out-of-sample IC −0.02, no skill.
 8. Placebo draws: 1,000 as pre-registered (dev and holdout). The holdout placebo uses the single frozen parameter set.
+
+- **Repository history note (11 Dec 2026).** A private study-notes file was removed from the whole git history before submission. This rewrote the hashes of every commit after `caf17cf`; the pre-registration commit `76c00ee` and `caf17cf` are unchanged, and all commit dates are preserved. Old hash `cccb81c` (cited above and in `results/FINAL_RUN_LOG.txt`) is now `d4f6244`; `6322c09` is now `aee6826`. No code, data or result file changed.
